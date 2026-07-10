@@ -27,20 +27,28 @@ export const Hero = () => {
         <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 88%, rgba(249,247,242,0.55) 0%, rgba(249,247,242,0) 50%)" }} />
       </div>
 
-      {/* Content — strictly minimal: name + CRM, kept low so the face stays clear */}
+      {/* Kicker — placed at the TOP, above the doctor's head (over the ceiling, no overlap) */}
+      <motion.div
+        initial={{ opacity: 0, y: -16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.2, delay: 0.3, ease: "easeOut" }}
+        className="absolute top-12 inset-x-0 z-10 px-6 text-center sm:top-16"
+      >
+        <span
+          className="text-[0.7rem] uppercase tracking-[0.25em] text-[#A08C78] sm:text-sm sm:tracking-[0.5em]"
+          style={{ fontFamily: "'Work Sans', sans-serif" }}
+        >
+          Nutrologia &amp; Endocrinologia
+        </span>
+      </motion.div>
+
+      {/* Content — name + CRM, kept low so the face stays clear */}
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 mb-10 flex flex-col items-center px-6 text-center sm:mb-14"
       >
-        <span
-          className="mb-3 text-xs uppercase tracking-[0.5em] text-[#A08C78] sm:text-sm"
-          style={{ fontFamily: "'Work Sans', sans-serif" }}
-        >
-          Nutrologia &amp; Endocrinologia
-        </span>
-
         <h1
           data-testid="hero-name"
           className="text-6xl font-light leading-none tracking-tight text-[#4A3B32] sm:text-7xl md:text-8xl"

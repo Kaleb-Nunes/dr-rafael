@@ -1,18 +1,19 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-import { DOCTOR, VIDEO, HERO_POSTER, LOGO } from "@/data/content";
+import { DOCTOR, VIDEO, HERO_POSTER } from "@/data/content";
 
 export const Hero = () => {
   return (
     <section
       data-testid="hero-section"
+      id="inicio"
       className="relative flex h-[100svh] min-h-[600px] w-full items-end justify-center overflow-hidden"
     >
-      {/* Background media — dr.rafael.mp4 in full HD */}
-      <div className="absolute inset-0">
+      {/* Background media — full video shown (no zoom/crop) on desktop, cover on mobile */}
+      <div className="absolute inset-0 bg-[#F9F7F2]">
         <video
           data-testid="hero-video"
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-top md:object-contain"
           src={VIDEO}
           poster={HERO_POSTER}
           autoPlay
@@ -26,25 +27,13 @@ export const Hero = () => {
         <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 88%, rgba(249,247,242,0.55) 0%, rgba(249,247,242,0) 50%)" }} />
       </div>
 
-      {/* Content — strictly minimal: logo + name + CRM */}
+      {/* Content — strictly minimal: name + CRM, kept low so the face stays clear */}
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 mb-16 flex flex-col items-center px-6 text-center sm:mb-20"
+        className="relative z-10 mb-10 flex flex-col items-center px-6 text-center sm:mb-14"
       >
-        {/* Brand logo */}
-        <div
-          data-testid="hero-logo"
-          className="mb-6 h-20 w-20 overflow-hidden rounded-full border border-[#D4C7BA] bg-white/70 shadow-[0_8px_24px_-8px_rgba(74,59,50,0.25)] backdrop-blur-md sm:h-24 sm:w-24"
-        >
-          <img
-            src={LOGO}
-            alt="Logo Dr. Rafael"
-            className="h-full w-full object-cover"
-          />
-        </div>
-
         <span
           className="mb-3 text-xs uppercase tracking-[0.5em] text-[#A08C78] sm:text-sm"
           style={{ fontFamily: "'Work Sans', sans-serif" }}

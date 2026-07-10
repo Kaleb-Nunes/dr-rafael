@@ -8,7 +8,7 @@ export const Results = () => {
     <section
       id="resultados"
       data-testid="results-section"
-      className="bg-[#F9F7F2] py-20 sm:py-32"
+      className="scroll-mt-16 bg-[#F9F7F2] py-20 sm:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <div className="mb-14 max-w-2xl">

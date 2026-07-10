@@ -23,7 +23,7 @@ export const DoctorBio = () => {
     <section
       id="doutor"
       data-testid="doctor-section"
-      className="bg-white py-20 sm:py-32"
+      className="scroll-mt-16 bg-white py-20 sm:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <div className="grid items-center gap-12 md:grid-cols-12">

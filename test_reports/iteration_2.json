@@ -1,0 +1,35 @@
+{
+  "summary": "Retested the new Navbar (scroll-based visibility + desktop/mobile menus), Treatment detail pages routing (/tratamento/:id), 'Saiba mais' links from tabs/accordion, hero video, WhatsApp CTAs, results carousel, and palette. All 11 requested feature areas pass. Fixed one minor testid accent-normalization bug in Navbar to match spec (nav-inicio / nav-mobile-inicio).",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "Navbar testid slug used to only strip 'ú' via /\\s|ú/g, missing other accents (í). Now normalized via NFD strip of diacritics so any nav label with accents produces the expected ascii testid.",
+    "whatsappUrl() appends prefilled '?text=...' query string to the base https://wa.me/5547991600349. This is standard WhatsApp deep-link behavior and considered acceptable; base number is correct."
+  ],
+  "updated_files": ["/app/frontend/src/components/landing/Navbar.js"],
+  "success_rate": {"backend": "N/A", "frontend": "100%"},
+  "test_credentials": "N/A",
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Frontend-only Dr. Rafael landing. New routes at /tratamento/:id. Navbar appears after scrollY>320 on Landing, alwaysSolid on treatment pages. Tab IDs: emagrecimento, reposicao-hormonal, terapia-injetavel, ganho-de-massa, entenda-emagrecimento, entenda-hipertrofia. All WhatsApp CTAs use base wa.me/5547991600349 with prefilled ?text= param — treat as valid.",
+  "verified": [
+    "Hero video + hero-name + hero-crm render (hero logo intentionally removed).",
+    "Navbar hidden at scrollY=0 and appears after scroll>320px with desktop links (nav-inicio, nav-tratamentos, nav-odoutor, nav-resultados, nav-contato), nav-whatsapp, navbar-logo.",
+    "Mobile (390px): navbar-menu-toggle opens menu with nav-mobile-* links + nav-mobile-whatsapp.",
+    "6 treatment tabs, each with cta-tab-<id> and saiba-mais-<id>.",
+    "saiba-mais click navigates to /tratamento/:id; treatment-page renders with header, paragraphs, 'O que está incluso' bullets, cta-treatment-page, back-link, and 5 other-treatment-<id> cards. Navbar is alwaysSolid there.",
+    "Direct URL /tratamento/reposicao-hormonal loads correct page (H1 'Reposição Hormonal').",
+    "Results carousel has result-card-julieta/eliza/ranolfo/katiany.",
+    "cta-doctor, cta-results, cta-final all present and point to wa.me/5547991600349 (with prefilled text) in _blank.",
+    "Mobile treatments accordion (6 items) renders and expandable.",
+    "No dark backgrounds detected — palette respected."
+  ],
+  "rca of the issue": "Old regex /\\s|ú/g only stripped a single accented character. 'Início' contains 'í' which was preserved, producing testid 'nav-início' instead of 'nav-inicio'. Fixed by NFD-normalizing and stripping the combining-diacritics unicode range."
+}

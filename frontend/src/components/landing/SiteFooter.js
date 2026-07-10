@@ -4,7 +4,7 @@ import { DOCTOR } from "@/data/content";
 import { CTAButton } from "./CTAButton";
 
 export const FinalCTA = () => (
-  <section data-testid="final-cta-section" className="bg-white py-20 sm:py-32">
+  <section id="contato" data-testid="final-cta-section" className="scroll-mt-16 bg-white py-20 sm:py-32">
     <div className="mx-auto max-w-4xl px-6 text-center sm:px-8">
       <motion.div
         initial={{ opacity: 0, y: 20 }}

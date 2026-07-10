@@ -1,7 +1,8 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  Scale, Activity, Syringe, Dumbbell, BookOpen, TrendingUp, Check, ChevronDown,
+  Scale, Activity, Syringe, Dumbbell, BookOpen, TrendingUp, Check, ChevronDown, ArrowRight,
 } from "lucide-react";
 import { TREATMENTS } from "@/data/content";
 import { CTAButton } from "./CTAButton";
@@ -43,8 +44,17 @@ const TreatmentBody = ({ item }) => (
           </li>
         ))}
       </ul>
-      <div className="mt-8">
+      <div className="mt-8 flex flex-wrap items-center gap-5">
         <CTAButton testId={`cta-tab-${item.id}`} />
+        <Link
+          to={`/tratamento/${item.id}`}
+          data-testid={`saiba-mais-${item.id}`}
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-[#42A79A] transition-colors duration-300 hover:text-[#368E82]"
+          style={{ fontFamily: "'Work Sans', sans-serif" }}
+        >
+          Saiba mais
+          <ArrowRight className="h-4 w-4" />
+        </Link>
       </div>
     </div>
   </div>
@@ -59,7 +69,7 @@ export const Treatments = () => {
     <section
       id="tratamentos"
       data-testid="treatments-section"
-      className="bg-[#F9F7F2] py-20 sm:py-32"
+      className="scroll-mt-16 bg-[#F9F7F2] py-20 sm:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <div className="mb-14 max-w-2xl">

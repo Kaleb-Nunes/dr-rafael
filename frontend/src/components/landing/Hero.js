@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-import { DOCTOR, VIDEO, PHOTOS } from "@/data/content";
+import { DOCTOR, VIDEO, HERO_POSTER, LOGO } from "@/data/content";
 
 export const Hero = () => {
   return (
@@ -14,16 +14,16 @@ export const Hero = () => {
           data-testid="hero-video"
           className="h-full w-full object-cover object-center"
           src={VIDEO}
-          poster={PHOTOS.antropometria}
+          poster={HERO_POSTER}
           autoPlay
           muted
           loop
           playsInline
           preload="auto"
         />
-        {/* Subtle luminous overlay — kept bright, never dark */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F2]/55 via-[#F9F7F2]/30 to-[#F9F7F2]/70" />
-        <div className="absolute inset-0 bg-white/20" />
+        {/* Subtle luminous overlay — light, keeps the video bright & vivid */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F2]/30 via-transparent to-[#F9F7F2]/60" />
+        <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 58%, rgba(249,247,242,0.45) 0%, rgba(249,247,242,0) 55%)" }} />
       </div>
 
       {/* Content — strictly minimal: logo + name + CRM */}
@@ -33,17 +33,16 @@ export const Hero = () => {
         transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 flex flex-col items-center px-6 text-center"
       >
-        {/* Typographic logo */}
+        {/* Brand logo */}
         <div
           data-testid="hero-logo"
-          className="mb-6 flex h-20 w-20 items-center justify-center rounded-full border border-[#D4C7BA] bg-white/70 backdrop-blur-md sm:h-24 sm:w-24"
+          className="mb-6 h-20 w-20 overflow-hidden rounded-full border border-[#D4C7BA] bg-white/70 shadow-[0_8px_24px_-8px_rgba(74,59,50,0.25)] backdrop-blur-md sm:h-24 sm:w-24"
         >
-          <span
-            className="text-4xl text-[#4A3B32] sm:text-5xl"
-            style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500 }}
-          >
-            R
-          </span>
+          <img
+            src={LOGO}
+            alt="Logo Dr. Rafael"
+            className="h-full w-full object-cover"
+          />
         </div>
 
         <span

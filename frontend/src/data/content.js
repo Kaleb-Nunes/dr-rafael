@@ -13,9 +13,13 @@ export const WHATSAPP_MESSAGE = encodeURIComponent(
 export const whatsappUrl = () =>
   `https://wa.me/${DOCTOR.whatsapp}?text=${WHATSAPP_MESSAGE}`;
 
-// Hero background video (1080p HD)
-export const VIDEO =
-  "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/wzb5vuu8_dr.rafael.mp4";
+// Hero background video (processed: text removed, trimmed, brightened, HD)
+export const VIDEO = "/dr-rafael-hero.mp4";
+export const HERO_POSTER = "/dr-rafael-hero-poster.jpg";
+
+// Brand logo (DA monogram)
+export const LOGO =
+  "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/g4jzmdga_favicon.png";
 
 // Real Dr. Rafael photos (uploaded assets)
 export const PHOTOS = {

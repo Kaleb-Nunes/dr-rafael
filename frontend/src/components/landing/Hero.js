@@ -6,7 +6,7 @@ export const Hero = () => {
   return (
     <section
       data-testid="hero-section"
-      className="relative flex h-[100svh] min-h-[600px] w-full items-center justify-center overflow-hidden"
+      className="relative flex h-[100svh] min-h-[600px] w-full items-end justify-center overflow-hidden"
     >
       {/* Background media — dr.rafael.mp4 in full HD */}
       <div className="absolute inset-0">
@@ -23,7 +23,7 @@ export const Hero = () => {
         />
         {/* Subtle luminous overlay — very light, lets the vivid video shine */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F2]/20 via-transparent to-[#F9F7F2]/55" />
-        <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 58%, rgba(249,247,242,0.40) 0%, rgba(249,247,242,0) 55%)" }} />
+        <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 88%, rgba(249,247,242,0.55) 0%, rgba(249,247,242,0) 50%)" }} />
       </div>
 
       {/* Content — strictly minimal: logo + name + CRM */}
@@ -31,7 +31,7 @@ export const Hero = () => {
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 flex flex-col items-center px-6 text-center"
+        className="relative z-10 mb-16 flex flex-col items-center px-6 text-center sm:mb-20"
       >
         {/* Brand logo */}
         <div

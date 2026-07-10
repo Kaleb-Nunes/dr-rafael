@@ -21,9 +21,9 @@ export const Hero = () => {
           playsInline
           preload="auto"
         />
-        {/* Subtle luminous overlay — light, keeps the video bright & vivid */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F2]/30 via-transparent to-[#F9F7F2]/60" />
-        <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 58%, rgba(249,247,242,0.45) 0%, rgba(249,247,242,0) 55%)" }} />
+        {/* Subtle luminous overlay — very light, lets the vivid video shine */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F2]/20 via-transparent to-[#F9F7F2]/55" />
+        <div className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 58%, rgba(249,247,242,0.40) 0%, rgba(249,247,242,0) 55%)" }} />
       </div>
 
       {/* Content — strictly minimal: logo + name + CRM */}

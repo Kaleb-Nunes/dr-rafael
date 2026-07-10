@@ -14,8 +14,8 @@ export const whatsappUrl = () =>
   `https://wa.me/${DOCTOR.whatsapp}?text=${WHATSAPP_MESSAGE}`;
 
 // Hero background video (processed: text removed, trimmed, brightened, HD)
-export const VIDEO = "/dr-rafael-hero.mp4";
-export const HERO_POSTER = "/dr-rafael-hero-poster.jpg";
+export const VIDEO = "/dr-rafael-hero.mp4?v=2";
+export const HERO_POSTER = "/dr-rafael-hero-poster.jpg?v=2";
 
 // Brand logo (DA monogram)
 export const LOGO =

@@ -1,0 +1,163 @@
+{
+  "theme": "light_only",
+  "archetype": "ORGANIC_AND_LUXURY",
+  "typography": {
+    "fonts": {
+      "headings": "'Cormorant Garamond', serif",
+      "body": "'Work Sans', sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl md:text-7xl font-light tracking-tight text-[#4A3B32]",
+      "h2": "text-3xl sm:text-4xl md:text-5xl font-light tracking-tight text-[#4A3B32]",
+      "h3": "text-2xl sm:text-3xl font-normal text-[#4A3B32]",
+      "h4": "text-lg sm:text-xl font-medium text-[#4A3B32]",
+      "body": "text-base sm:text-lg font-light leading-relaxed text-[#5D4A3E]",
+      "small": "text-sm tracking-wide text-[#A08C78]"
+    },
+    "guidelines": [
+      "Use Cormorant Garamond exclusively for headings, establishing a premium, luxurious medical feel.",
+      "Never use bold (700) for headings. Stick to Light (300) or Regular (400) to keep the layout airy.",
+      "Body text should use Work Sans for maximum legibility and modern cleanliness.",
+      "Ensure heading line-heights are tight (leading-none or leading-tight) while body text breathes (leading-relaxed)."
+    ]
+  },
+  "colors": {
+    "backgrounds": {
+      "main_beige": "#F9F7F2",
+      "surface_white": "#FFFFFF",
+      "overlay_light": "rgba(255, 255, 255, 0.25)"
+    },
+    "text": {
+      "primary_brown": "#4A3B32",
+      "secondary_brown": "#725C4D",
+      "subtle_brown": "#A08C78"
+    },
+    "borders": {
+      "light_brown": "#D4C7BA",
+      "active_brown": "#A08C78"
+    },
+    "accents": {
+      "aqua_green_cta": "#42A79A",
+      "aqua_green_hover": "#368E82"
+    },
+    "guidelines": [
+      "STRICT RULE: NO dark themes, NO black, NO charcoal gray. The darkest color allowed is the primary text color (#4A3B32) which is a deep brown used specifically to pass accessibility contrast ratios.",
+      "The entire visual must feel 100% clean, luminous, bright, and luxurious.",
+      "Use Aqua Green exclusively for primary Call-to-Action buttons (WhatsApp) and key interaction accents."
+    ]
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft_card": "0 10px 40px -10px rgba(74, 59, 50, 0.08)",
+      "button_glow": "0 8px 20px -6px rgba(66, 167, 154, 0.4)"
+    },
+    "borders": "1px solid #D4C7BA",
+    "radii": {
+      "cards": "rounded-2xl",
+      "buttons": "rounded-full",
+      "tags": "rounded-full"
+    },
+    "motion": {
+      "hover": "transition-all duration-300 ease-out",
+      "entrance": "framer-motion fade-in-up with subtle stagger"
+    }
+  },
+  "layouts": {
+    "spacing": {
+      "section_padding": "py-20 sm:py-32",
+      "container": "max-w-7xl mx-auto px-6 sm:px-8",
+      "gap": "gap-8 sm:gap-12"
+    },
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-6"
+  },
+  "components": {
+    "hero": {
+      "layout": "100vh height, flex items-center justify-center text-center relative overflow-hidden",
+      "background": "Absolute positioning, object-cover full screen image/video with bg-white/20 overlay. DO NOT make the overlay darker.",
+      "content": "STRICT CONSTRAINT: Only contains the Logo, Name 'Dr. Rafael', and 'CRM-SC 32801'. No other text, no buttons. Centered elegantly. Use Framer Motion for a slow, graceful fade-in."
+    },
+    "tabs_accordion": {
+      "desktop": "Horizontal pill-shaped tabs (flex row, wrap). Inactive: bg-white, text-[#725C4D], border border-[#D4C7BA]. Active: bg-[#A08C78], text-white. Content area below fades in smoothly.",
+      "mobile": "Collapses into a standard Accordion. Touch-friendly hit areas (min 48px height).",
+      "content": "Rich text and icon lists explaining the 6 treatments: Emagrecimento, Reposição Hormonal, Terapia Injetável, Ganho de Massa, Entenda sobre Emagrecimento, Entenda sobre Hipertrofia."
+    },
+    "doctor_bio": {
+      "layout": "Bento grid (md:grid-cols-12). 1 large portrait spanning 6 cols, 2 smaller context photos stacked spanning 6 cols or side-by-side. Text overlaid or elegantly placed alongside.",
+      "styling": "Images must have rounded-2xl corners and soft_card shadows. Clean, white background for text cards."
+    },
+    "real_results_carousel": {
+      "layout": "Elegant Swiper or Framer Motion horizontal carousel of 'Before/After' cards.",
+      "card_styling": "bg-white, rounded-2xl, p-4. Images must be high quality.",
+      "tags": "Absolute positioned or inline tags (e.g., '-20kg', '4 meses'). Styling: bg-[#F9F7F2] text-[#4A3B32] px-3 py-1 rounded-full text-sm font-medium border border-[#D4C7BA]."
+    },
+    "cta_button": {
+      "styling": "bg-[#42A79A] hover:bg-[#368E82] text-white px-8 py-4 rounded-full text-lg font-medium transition-all shadow-button_glow flex items-center justify-center gap-2",
+      "interaction": "Scale up slightly on hover (scale-105). Include a subtle WhatsApp icon."
+    },
+    "footer": {
+      "layout": "Minimalist. bg-[#F9F7F2] or white. Contains clinic address, legal disclaimers, CRM repetition, and simple social links.",
+      "typography": "text-sm text-[#A08C78]"
+    }
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.pexels.com/photos/16571735/pexels-photo-16571735.jpeg",
+        "category": "hero_background",
+        "description": "Sleek, bright, contemporary luxury clinic room. Use as the 100vh hero background with a light overlay."
+      },
+      {
+        "url": "https://images.pexels.com/photos/19438563/pexels-photo-19438563.jpeg",
+        "category": "doctor_bio_1",
+        "description": "Main professional portrait of the doctor in white coat."
+      },
+      {
+        "url": "https://images.pexels.com/photos/6762869/pexels-photo-6762869.jpeg",
+        "category": "doctor_bio_2",
+        "description": "Secondary portrait for bento grid, conveying trust and professionalism."
+      },
+      {
+        "url": "https://images.pexels.com/photos/6129500/pexels-photo-6129500.jpeg",
+        "category": "doctor_bio_3",
+        "description": "Tertiary portrait for bento grid."
+      },
+      {
+        "url": "https://images.pexels.com/photos/16962908/pexels-photo-16962908.jpeg",
+        "category": "real_results_1",
+        "description": "Fitness transformation result photo (Hipertrofia / Ganho de Massa)."
+      },
+      {
+        "url": "https://images.pexels.com/photos/35439074/pexels-photo-35439074.jpeg",
+        "category": "real_results_2",
+        "description": "Athletic body result photo."
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast": "Ensure the primary brown text (#4A3B32) is used against the beige (#F9F7F2) and white backgrounds to pass WCAG AA standards. Aqua green buttons must use white text.",
+    "motion": "Respect prefers-reduced-motion for all Framer Motion and carousel animations.",
+    "testing": "All interactive elements (tabs, accordion triggers, CTA buttons, carousel controls) MUST include `data-testid` attributes (e.g., `data-testid='whatsapp-cta-hero'`)."
+  },
+  "instructions_to_main_agent": [
+    "Install required dependencies: framer-motion, lucide-react, clsx, tailwind-merge.",
+    "Build the UI in React (.js files). Do not use TypeScript (.tsx).",
+    "Adhere STRICTLY to the 'No Dark Theme/Colors' constraint. If any component defaults to black text, override it with text-[#4A3B32].",
+    "Section 1 (Hero) must be religiously minimal: ONLY the background image, subtle white/20 overlay, centered Doctor Name (Cormorant Garamond), Logo (if provided/mocked), and CRM. Do NOT add buttons here.",
+    "Implement Tabs for desktop that smoothly transform into Shadcn/custom Accordions on mobile screens.",
+    "For the real results section, tags like '-20kg' must be clearly visible and elegantly styled inside the cards."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling. Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) where appropriate, but keep it bright/warm for this specific project.",
+    "You MUST NOT apply universal transition (e.g., `transition: all`). Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container using text-align. Disrupts reading flow.",
+    "Always use modern button styles (pill-shaped) with interaction animations.",
+    "NEVER use AI assistant Emoji characters (🤖🧠) for icons. Use lucide-react icons.",
+    "Every interaction needs micro-animations - hover states, transitions, entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, custom cursors, selection states, and loading animations separate good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "All interactive and key informational elements MUST include a `data-testid` attribute to facilitate robust automated testing."
+  ]
+}

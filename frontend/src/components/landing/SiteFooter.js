@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { MapPin, Phone, Instagram } from "lucide-react";
+import { Link } from "react-router-dom";
+import { MapPin, Phone, Instagram, Upload } from "lucide-react";
 import { DOCTOR } from "@/data/content";
 import { CTAButton } from "./CTAButton";
 
@@ -81,6 +82,10 @@ export const SiteFooter = () => (
       </div>
 
       <div className="mt-10 border-t border-[#EFE8DE] pt-6 text-center">
+        <div className="mb-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm" style={{ fontFamily: "'Work Sans', sans-serif" }}>
+          <Link to="/enviar" data-testid="footer-send-exams" className="text-[#725C4D] transition-colors hover:text-[#42A79A]">Enviar exames</Link>
+          <Link to="/admin" data-testid="footer-admin" className="text-[#A08C78] transition-colors hover:text-[#42A79A]">Área do médico</Link>
+        </div>
         <p
           className="text-xs leading-relaxed text-[#A08C78]"
           style={{ fontFamily: "'Work Sans', sans-serif" }}

@@ -31,7 +31,7 @@ export const Results = () => {
           className="-mx-6 flex snap-x snap-mandatory gap-6 overflow-x-auto px-6 pb-4 sm:mx-0 sm:px-0"
           data-testid="results-carousel"
         >
-          {RESULTS.map((r, i) => (
+          {data.map((r, i) => (
             <motion.div
               key={r.id}
               initial={{ opacity: 0, y: 20 }}
@@ -82,6 +82,13 @@ export const Results = () => {
         <div className="mt-12 flex justify-center">
           <CTAButton testId="cta-results" label="Quero esse resultado" size="lg" />
         </div>
+      </div>
+    </section>
+  );
+};
+
+export default Results;
+</div>
       </div>
     </section>
   );

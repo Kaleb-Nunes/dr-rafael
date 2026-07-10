@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { DOCTOR, VIDEO, HERO_POSTER } from "@/data/content";
 
-export const Hero = () => {
+export const Hero = ({ videoUrl }) => {
   return (
     <section
       data-testid="hero-section"

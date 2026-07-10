@@ -88,10 +88,4 @@ export const Results = () => {
 };
 
 export default Results;
-</div>
-      </div>
-    </section>
-  );
-};
 
-export default Results;

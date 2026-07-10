@@ -1,34 +1,38 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.App {
+  min-height: 100vh;
+  background-color: #F9F7F2;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Elegant selection color within the palette */
+::selection {
+  background-color: rgba(66, 167, 154, 0.18);
+  color: #4A3B32;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Slim, warm scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EFE7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4C7BA;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A08C78;
 }
 
-.App-link {
-    color: #61dafb;
+/* Hide horizontal scrollbar on the results carousel while keeping scroll */
+[data-testid="results-carousel"] {
+  scrollbar-width: none;
+}
+[data-testid="results-carousel"]::-webkit-scrollbar {
+  display: none;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+html {
+  scroll-behavior: smooth;
 }

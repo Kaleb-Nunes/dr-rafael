@@ -1,0 +1,19 @@
+{
+  "summary": "Frontend smoke test of Dr. Rafael landing page on desktop (1920px) and mobile (390px). All requested data-testid elements present, tabs and accordion interact correctly, all WhatsApp CTAs point to https://wa.me/5547991600349 with target=_blank, doctor bio has 3 images, results carousel shows all 5 result cards, footer contains name/CRM, and no dark backgrounds detected on major containers. 28/28 checks passed.",
+  "tested_scope": ["frontend", "integration"],
+  "passed": [
+    "Hero: hero-section, hero-name (Dr. Rafael), hero-crm (CRM-SC 32801), hero-logo present",
+    "Desktop: treatment-tabs visible; all 6 tabs (emagrecimento, reposicao-hormonal, terapia-injetavel, ganho-de-massa, entenda-emagrecimento, entenda-hipertrofia) activate content + expose matching cta-tab-* with correct WhatsApp URL and target=_blank",
+    "Doctor section present with >=3 images and cta-doctor pointing to wa.me/5547991600349",
+    "Results carousel present with all 5 cards (julieta, eliza, ranolfo, leonardo, katiany); cta-results correct",
+    "cta-final href points to wa.me/5547991600349 and opens in new tab",
+    "site-footer visible and contains 'Rafael' and '32801'",
+    "No dark backgrounds detected on body/main/section/footer/major divs (palette respected)",
+    "Mobile 390px: treatment-accordion visible; desktop pill tabs hidden; accordion-reposicao-hormonal toggle expands and shows CTA"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "N/A (frontend-only)", "frontend": "100% (28/28)"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}

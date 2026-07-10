@@ -13,6 +13,10 @@ export const WHATSAPP_MESSAGE = encodeURIComponent(
 export const whatsappUrl = () =>
   `https://wa.me/${DOCTOR.whatsapp}?text=${WHATSAPP_MESSAGE}`;
 
+// Hero background video (1080p HD)
+export const VIDEO =
+  "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/wzb5vuu8_dr.rafael.mp4";
+
 // Real Dr. Rafael photos (uploaded assets)
 export const PHOTOS = {
   antropometria:
@@ -118,11 +122,34 @@ export const TREATMENTS = [
   },
 ];
 
-// Placeholder result cases — real before/after photos to be provided by client
+// Real before/after result photos (uploaded by client)
 export const RESULTS = [
-  { id: "julieta", name: "Julieta", tags: ["-20kg", "4 meses"] },
-  { id: "eliza", name: "Eliza", tags: ["-15kg", "5 meses"] },
-  { id: "ranolfo", name: "Ranolfo", tags: ["+8kg massa", "6 meses"] },
-  { id: "leonardo", name: "Leonardo", tags: ["+12kg massa", "8 meses"] },
-  { id: "katiany", name: "Katiany", tags: ["-18kg", "6 meses"] },
+  {
+    id: "ranolfo",
+    name: "Ranolfo",
+    tags: ["-7kg", "2 meses"],
+    image:
+      "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/2fx1g1go_resultado_ranolfo.jpg",
+  },
+  {
+    id: "katiany",
+    name: "Katiany",
+    tags: ["-10kg", "4 meses"],
+    image:
+      "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/8rhp9yd0_resultado_katiany.jpg",
+  },
+  {
+    id: "eliza",
+    name: "Eliza",
+    tags: ["Lipedema", "Antes & Depois"],
+    image:
+      "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/ix2vp11t_resultado_eliza.jpg",
+  },
+  {
+    id: "julieta",
+    name: "Julieta",
+    tags: ["Recomposição", "Antes & Depois"],
+    image:
+      "https://customer-assets.emergentagent.com/job_premium-health-dr/artifacts/fo7iltxo_Julieta_resultado.jpg",
+  },
 ];

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-import { DOCTOR, PHOTOS } from "@/data/content";
+import { DOCTOR, VIDEO, PHOTOS } from "@/data/content";
 
 export const Hero = () => {
   return (
@@ -8,12 +8,18 @@ export const Hero = () => {
       data-testid="hero-section"
       className="relative flex h-[100svh] min-h-[600px] w-full items-center justify-center overflow-hidden"
     >
-      {/* Background media (photo fallback for dr.rafael.mp4) */}
+      {/* Background media — dr.rafael.mp4 in full HD */}
       <div className="absolute inset-0">
-        <img
-          src={PHOTOS.antropometria}
-          alt="Dr. Rafael em atendimento"
+        <video
+          data-testid="hero-video"
           className="h-full w-full object-cover object-center"
+          src={VIDEO}
+          poster={PHOTOS.antropometria}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
         />
         {/* Subtle luminous overlay — kept bright, never dark */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#F9F7F2]/55 via-[#F9F7F2]/30 to-[#F9F7F2]/70" />

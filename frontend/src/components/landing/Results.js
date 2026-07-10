@@ -1,19 +1,7 @@
 import { motion } from "framer-motion";
-import { ImageIcon, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { RESULTS } from "@/data/content";
 import { CTAButton } from "./CTAButton";
-
-const Placeholder = ({ label }) => (
-  <div className="flex flex-1 flex-col items-center justify-center gap-2 bg-[#F4EFE7] py-10">
-    <ImageIcon className="h-7 w-7 text-[#C9B9A6]" strokeWidth={1.5} />
-    <span
-      className="text-xs uppercase tracking-[0.2em] text-[#A08C78]"
-      style={{ fontFamily: "'Work Sans', sans-serif" }}
-    >
-      {label}
-    </span>
-  </div>
-);
 
 export const Results = () => {
   return (
@@ -51,11 +39,15 @@ export const Results = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
               data-testid={`result-card-${r.id}`}
-              className="w-[280px] flex-none snap-start rounded-2xl border border-[#D4C7BA] bg-white p-4 shadow-[0_10px_40px_-10px_rgba(74,59,50,0.08)] sm:w-[320px]"
+              className="w-[280px] flex-none snap-start rounded-2xl border border-[#D4C7BA] bg-white p-4 shadow-[0_10px_40px_-10px_rgba(74,59,50,0.08)] sm:w-[340px]"
             >
-              <div className="flex h-56 gap-2 overflow-hidden rounded-xl">
-                <Placeholder label="Antes" />
-                <Placeholder label="Depois" />
+              <div className="flex aspect-[4/5] items-center justify-center overflow-hidden rounded-xl bg-[#F4EFE7]">
+                <img
+                  src={r.image}
+                  alt={`Resultado ${r.name} — antes e depois`}
+                  loading="lazy"
+                  className="h-full w-full object-contain"
+                />
               </div>
               <div className="mt-4 flex items-center justify-between px-1">
                 <span

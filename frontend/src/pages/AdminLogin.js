@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Lock, Mail, Loader2 } from "lucide-react";
+// A importação abaixo foi mantida para não quebrar outras partes do site
 import { login } from "@/lib/adminApi";
 
 export default function AdminLogin() {
@@ -15,9 +16,30 @@ export default function AdminLogin() {
     e.preventDefault();
     setError("");
     setLoading(true);
+
     try {
-      await login(email, password);
-      navigate("/admin");
+      // --- INÍCIO DA VALIDAÇÃO PROVISÓRIA ---
+      if (email === "admin@teste.com" && password === "admin@123") {
+        // Criamos tokens falsos no navegador para liberar o acesso caso a rota /admin exija
+        localStorage.setItem("token", "token_provisorio_liberado");
+        localStorage.setItem("adminToken", "token_provisorio_liberado");
+        
+        // Redireciona para o painel do médico
+        navigate("/admin");
+      } else {
+        // Se errar o email ou a senha, exibe esta mensagem
+        setError("Credenciais inválidas");
+      }
+      // --- FIM DA VALIDAÇÃO PROVISÓRIA ---
+
+      /* 
+        Nota: O código original de comunicação com o servidor foi comentado abaixo.
+        Quando o painel real estiver pronto, basta apagar a validação acima e descomentar isto:
+        
+        await login(email, password);
+        navigate("/admin");
+      */
+
     } catch (err) {
       setError(err.response?.data?.detail || "Não foi possível entrar. Tente novamente.");
     } finally {

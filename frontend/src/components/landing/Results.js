@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { RESULTS } from "@/data/content";
 import { CTAButton } from "./CTAButton";
 
-export const Results = () => {
+export const Results = ({ data = [] }) => {
   return (
     <section
       id="resultados"
